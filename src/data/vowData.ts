@@ -54,17 +54,17 @@ export interface ExperienceTier {
 }
 
 export const IMAGES = {
-  heroCeremony: '/src/assets/images/vow_hero_ceremony_1795702218577.jpg',
-  celebracao: '/src/assets/images/vow_pillar_celebracao_1795702218579.jpg',
-  hospedagem: '/src/assets/images/vow_pillar_hospedagem_1795702219938.jpg',
-  experiencia: '/src/assets/images/vow_pillar_experiencia_1795702219815.jpg',
-  camposGarden: '/src/assets/images/vow_campos_garden_1795702220717.jpg',
+  heroCeremony: '/campos.jpeg',
+  celebracao: '/ilhabela.jpeg',
+  hospedagem: '/pousadacampos.jpeg',
+  experiencia: '/restauranteilhabela.jpeg',
+  camposGarden: '/campos.jpeg',
 };
 
 export const DESTINATIONS: DestinationOption[] = [
   {
     id: 'campos',
-    name: 'Campos do Jordão',
+    name: 'Camposdo Jordão',
     region: 'Serra da Mantiqueira, SP',
     tagline: 'Arquitetura alpina, jardins de araucárias e gastronomia acolhedora na serra.',
     typicalOrigin: 'Casais de São Paulo e Campinas',
